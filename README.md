@@ -10,8 +10,8 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Featured Project — SOC Automation Platform
 
-**Latest stable release:** v1.0.2 (GA Patch · `epoch: 2`)  
-**Unified Manager / TUI / Web Console:** v1.0.2  
+**Latest stable release:** v1.0.3 (GA Patch · `epoch: 2`)  
+**Unified Manager / TUI / Web Console:** v1.0.3  
 **Edition:** Gemini · Antigravity Edition  
 **Documentation:** Bahasa Indonesia and English  
 **Release channel:** Stable
@@ -32,7 +32,7 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 - Evaluates strict, analyst-approved Non-AI False Positive Playbooks and Shared Allowlists to close routine alerts with zero AI token usage.
 - Routes remaining sanitized alerts through a 19-model Gemini fallback rotation with automatic cooldown, recovery, and thread-safe per-ticket model tracking.
 - Sends source- and model-labeled Telegram notifications (`AI Analysis (Gemini) · <model>`, `Playbook (Non-AI)`, `Shared Allowlist (Non-AI)`) across dedicated operational topics.
-- Provides a curses-based operations TUI and a read-only Web SIEM Console (`127.0.0.1` loopback-only) featuring per-model Gemini output analytics (`/api/ai-models`), playbook telemetry, and sanitized diagnostic inspection.
+- Provides a curses-based operations TUI and a read-only Web SIEM Console (`127.0.0.1` loopback-only, strict CSP) featuring live in-flight queue hygiene with dead-PID filtering, per-model Gemini output analytics (`/api/ai-models`), playbook telemetry, and sanitized diagnostic inspection.
 - Supports atomic blue/green online and offline stopped-safe deployments, pre-deploy backups, automatic rollback, diagnostics, and maintenance.
 - Builds verified release packages and Full Installers using explicit source allowlisting, secret scanning, SHA-256 checksums, manifests, compilation checks, and ZIP-integrity validation.
 
@@ -111,7 +111,7 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Release Security
 
-Published SOC Automation `v1.0.2` release packages are verified against:
+Published SOC Automation `v1.0.3` release packages are verified against:
 
 - Active-source scan
 - Package security scan
