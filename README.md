@@ -10,8 +10,8 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Featured Project — SOC Automation Platform
 
-**Latest stable release:** v1.0.3 (GA Patch · `epoch: 2`)  
-**Unified Manager / TUI / Web Console:** v1.0.3  
+**Latest stable release:** v1.0.4 (GA Patch · `epoch: 2`)  
+**Unified Manager / TUI / Web Console:** v1.0.4  
 **Edition:** Gemini · Antigravity Edition  
 **Documentation:** Bahasa Indonesia and English  
 **Release channel:** Stable
@@ -29,7 +29,7 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 - Retrieves SIEM evidence only when the effective feature state permits it.
 - Applies deterministic Python sanitization (including positional credential redaction) before external AI processing.
 - Uses Local AI to detect residual sensitive data and enforces a fail-closed privacy gate.
-- Evaluates strict, analyst-approved Non-AI False Positive Playbooks and Shared Allowlists to close routine alerts with zero AI token usage.
+- Evaluates strict, analyst-approved Non-AI False Positive Playbooks and Shared Allowlists to close routine alerts with zero AI token usage, backed by a scheduled Autonomous Playbook Miner (`soc-playbook-miner.service`) and 100% interactive fail-closed Telegram inline approvals (**Aktifkan / Ulas Lagi / Tolak**).
 - Routes remaining sanitized alerts through a 19-model Gemini fallback rotation with automatic cooldown, recovery, and thread-safe per-ticket model tracking.
 - Sends source- and model-labeled Telegram notifications (`AI Analysis (Gemini) · <model>`, `Playbook (Non-AI)`, `Shared Allowlist (Non-AI)`) across dedicated operational topics.
 - Provides a curses-based operations TUI and a read-only Web SIEM Console (`127.0.0.1` loopback-only, strict CSP) featuring live in-flight queue hygiene with dead-PID filtering, per-model Gemini output analytics (`/api/ai-models`), playbook telemetry, and sanitized diagnostic inspection.
@@ -101,7 +101,7 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 - Built a privacy-first SOC automation workflow from ticket intake through analysis and controlled response.
 - Designed a Local AI and 19-model Gemini fallback pipeline that separates sensitive-data detection from sanitized external analysis, complete with per-model Telegram attribution and Web Dashboard outcome analytics.
-- Implemented a strict Non-AI Playbook Engine with pattern mining, dry-run validation, and adversarial fail-closed guardrails to reduce external AI quota usage.
+- Implemented a strict Non-AI Playbook Engine with scheduled autonomous pattern mining, 5-layer 0-TP adversarial dry-run verification, fail-closed `TELEGRAM_APPROVER_USER_IDS` interactive Telegram approvals, and safety guardrails to reduce external AI quota usage.
 - Implemented configurable operating profiles, including Jira Intake Only and Full Automation.
 - Added operational visibility for workers, services, feature states, AI providers, ticket processing, and sanitized log diagnostics.
 - Built a Safe Release & Full Installer workflow with security scanning and integrity gates.
@@ -111,7 +111,7 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Release Security
 
-Published SOC Automation `v1.0.3` release packages are verified against:
+Published SOC Automation `v1.0.4` release packages are verified against:
 
 - Active-source scan
 - Package security scan
