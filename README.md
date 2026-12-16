@@ -10,8 +10,8 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Featured Project — SOC Automation Platform
 
-**Latest stable release:** v1.2.0 (Minor Release · `epoch: 2`)  
-**Unified Manager / TUI / Web Console:** v1.2.0  
+**Latest stable release:** v1.3.0 (Minor Release · `epoch: 2`)  
+**Unified Manager / TUI / Web Console:** v1.3.0  
 **Edition:** Gemini · Antigravity Edition  
 **Documentation:** Bahasa Indonesia and English  
 **Release channel:** Stable
@@ -107,13 +107,14 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 - Implemented configurable operating profiles, including Jira Intake Only and Full Automation.
 - Added operational visibility for workers, services, feature states, AI providers, ticket processing, and sanitized log diagnostics.
 - Built a Safe Release & Full Installer workflow with security scanning and integrity gates.
+- Added a stdlib-only Unified Regression Suite (`run_regression_suite.py`, `socctl.py verify`), read-only Gemini 404 quarantine telemetry across Telegram Control Panel and Web SIEM Console, and a 3-Repo Release Orchestrator (`release_orchestrator.py`).
 - Published complete bilingual operational documentation and public-safe release assets.
 
 ---
 
 ## Release Security
 
-Published SOC Automation `v1.2.0` release packages are verified against:
+Published SOC Automation `v1.3.0` release packages are verified against:
 
 - Active-source scan
 - Package security scan
