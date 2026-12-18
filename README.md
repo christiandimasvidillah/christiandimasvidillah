@@ -10,8 +10,8 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Featured Project — SOC Automation Platform
 
-**Latest stable release:** v1.4.1 (Minor Release · `epoch: 2`)  
-**Unified Manager / TUI / Web Console:** v1.4.1  
+**Latest stable release:** v1.4.2 (Minor Release · `epoch: 2`)  
+**Unified Manager / TUI / Web Console:** v1.4.2  
 **Edition:** Gemini · Antigravity Edition  
 **Documentation:** Bahasa Indonesia and English  
 **Release channel:** Stable
@@ -115,7 +115,7 @@ My featured portfolio project is **SOC Automation Platform**, a Python-based Sec
 
 ## Release Security
 
-Published SOC Automation `v1.4.1` release packages are verified against:
+Published SOC Automation `v1.4.2` release packages are verified against:
 
 - Active-source scan
 - Package security scan
